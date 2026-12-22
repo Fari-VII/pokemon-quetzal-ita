@@ -1,0 +1,17 @@
+# Escludi tutti i file privati e i pacchetti di lavoro
+*.gba
+*.GBA
+*.sav
+*.sa[2-4]
+*.ss*
+*.state
+*.zip
+*.rar
+*.7z
+*.exe
+*.dll
+*.log
+.env*
+.DS_Store
+Thumbs.db
+node_modules/

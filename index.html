@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#082535">
+  <meta name="description" content="Crea Pokémon Quetzal ITA 7B20 da Pokémon Emerald USA. La patch si applica direttamente nel browser e la ROM resta sul tuo dispositivo.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; worker-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta property="og:title" content="Pokémon Quetzal ITA">
+  <meta property="og:description" content="Applica la patch italiana 7B20 a Pokémon Emerald USA direttamente dal browser.">
+  <meta property="og:image" content="https://fari-vii.github.io/pokemon-quetzal-ita/assets/anteprima.png">
+  <meta property="og:locale" content="it_IT">
+  <link rel="icon" href="assets/piuma.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <title>Pokémon Quetzal ITA · Patch italiana 7B20</title>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6c-3-2-6-2-10-1v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1v14"/></symbol>
+    <symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9.3 9a2.8 2.8 0 0 1 5.5.6c0 2.6-2.8 2.2-2.8 4M12 17v.1"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+    <symbol id="upload" viewBox="0 0 24 24"><path d="M12 16V3M6.5 8.5 12 3l5.5 5.5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="downloadIcon" viewBox="0 0 24 24"><path d="M12 3v13M6.5 10.5 12 16l5.5-5.5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="lock" viewBox="0 0 24 24"><rect x="4.5" y="10" width="15" height="11" rx="2.5"/><path d="M7.5 10V7a4.5 4.5 0 0 1 9 0v3M12 14.5v2"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="ok" viewBox="0 0 24 24"><path d="M4 13l5 5 11-12"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 1a11 11 0 0 0-3.48 21.44c.55.1.75-.24.75-.53v-2.05c-3.06.66-3.71-1.3-3.71-1.3-.5-1.27-1.22-1.61-1.22-1.61-1-.68.08-.67.08-.67 1.1.08 1.69 1.14 1.69 1.14.98 1.68 2.58 1.19 3.2.91.1-.71.39-1.19.7-1.46-2.44-.28-5.01-1.22-5.01-5.43 0-1.2.43-2.18 1.13-2.95-.11-.28-.49-1.4.11-2.91 0 0 .92-.3 3.03 1.13a10.47 10.47 0 0 1 5.52 0c2.11-1.43 3.03-1.13 3.03-1.13.6 1.51.23 2.63.11 2.91.7.77 1.13 1.75 1.13 2.95 0 4.22-2.58 5.15-5.03 5.42.4.34.75 1.01.75 2.04v3.01c0 .29.2.64.76.53A11 11 0 0 0 12 1Z"/></symbol>
+  </svg>
+  <header>
+    <div class="bar">
+      <a class="brand" href="./" aria-label="Quetzal ITA, pagina iniziale"><img src="assets/piuma.png" width="36" height="36" alt="">Quetzal <span>ITA</span></a>
+      <nav aria-label="Collegamenti principali">
+        <button data-open="guide"><svg><use href="#book"/></svg>Guida</button>
+        <button data-open="faq"><svg><use href="#help"/></svg>FAQ</button>
+        <a class="github" href="https://github.com/Fari-VII/pokemon-quetzal-ita" target="_blank" rel="noopener noreferrer" aria-label="Progetto su GitHub"><svg><use href="#github"/></svg><span>GitHub</span><svg class="ext"><use href="#arrow"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="hero">
+      <div class="scene"></div>
+      <div class="banner">
+        <h1><img class="title-art" src="assets/quetzal.png" alt="Pokémon Quetzal ITA"></h1>
+        <img class="bird" src="assets/uccello.png" alt="" fetchpriority="high">
+      </div>
+    </div>
+    <section class="panel" aria-labelledby="heading">
+      <div class="head"><h2 id="heading">Applica la patch italiana</h2><span class="version"><i></i>7B20</span></div>
+      <div class="drop" id="drop">
+        <img class="cart" src="assets/cartuccia.png" alt="" width="96" height="76">
+        <div class="feedback" aria-live="polite" aria-atomic="true">
+          <h3 id="title">Trascina qui la tua ROM</h3>
+          <p id="subtitle">Pokémon Emerald (USA, Europe) <span class="sep">· </span><span class="type">.gba · 16 MB</span></p>
+        </div>
+        <progress id="progress" max="100" value="0" aria-label="Avanzamento" hidden></progress>
+        <input id="file" type="file" accept=".gba" aria-label="Scegli una ROM di Pokémon Emerald" hidden>
+        <button class="primary" id="pick" disabled><svg><use href="#upload"/></svg><span>Scegli file</span></button>
+        <a class="primary" id="download" download="Pokemon-Quetzal-ITA-7B20.gba" hidden><svg><use href="#downloadIcon"/></svg>Scarica la ROM</a>
+        <button class="text-btn" id="reset" hidden>Annulla</button>
+        <noscript>Attiva JavaScript per applicare la patch nel browser.</noscript>
+      </div>
+      <div class="notes">
+        <span><svg><use href="#lock"/></svg>La ROM resta sul tuo dispositivo.</span>
+        <button class="text-btn" data-open="base">Quale ROM devo usare?</button>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <a class="manual" href="patch/Quetzal-ITA-7B20-da-Emerald-USA.bps" download><svg><use href="#downloadIcon"/></svg>Scarica solo la patch BPS</a>
+    <p>Progetto amatoriale indipendente. Pokémon appartiene ai rispettivi titolari.</p>
+  </footer>
+  <dialog id="guide" aria-labelledby="guide-title">
+    <button class="x" aria-label="Chiudi"><svg><use href="#close"/></svg></button>
+    <h2 id="guide-title">Come applicare la patch</h2>
+    <ol>
+      <li><b>Prepara una copia del gioco.</b> Usa Pokémon Emerald in inglese per Game Boy Advance. Se è in un archivio ZIP, estrai prima il file .gba.</li>
+      <li><b>Scegli il file .gba.</b> Il browser controlla la versione e scarica la patch 7B20. L’applicazione è automatica. Tieni aperta questa pagina.</li>
+      <li><b>Premi “Scarica la ROM”.</b> Salva il nuovo file separatamente e aprilo con il tuo emulatore GBA.</li>
+    </ol>
+    <p>Il file originale rimane intatto. Conserva una copia dei tuoi salvataggi prima di iniziare.</p>
+  </dialog>
+  <dialog id="base" aria-labelledby="base-title">
+    <button class="x" aria-label="Chiudi"><svg><use href="#close"/></svg></button>
+    <h2 id="base-title">La ROM compatibile</h2>
+    <p>Usa una copia originale in inglese di <b>Pokémon Emerald Version (USA, Europe)</b> per Game Boy Advance.</p>
+    <dl><dt>Formato</dt><dd>.gba</dd><dt>Dimensione</dt><dd>16.777.216 byte</dd><dt>Codice di gioco</dt><dd>BPEE · rev. 0</dd><dt>CRC32</dt><dd>1F1C08FB</dd></dl>
+    <p>La versione italiana di Smeraldo e le ROM già modificate sono incompatibili. Non serve installare prima Quetzal.</p>
+  </dialog>
+  <dialog id="faq" aria-labelledby="faq-title">
+    <button class="x" aria-label="Chiudi"><svg><use href="#close"/></svg></button>
+    <h2 id="faq-title">Domande frequenti</h2>
+    <details open><summary>Il sito riceve la mia ROM?</summary><p>No. Il browser legge il file, applica la patch e verifica il risultato sul tuo dispositivo. La ROM e i salvataggi non vengono inviati al sito.</p></details>
+    <details><summary>Devo scaricare anche la patch BPS?</summary><p>No. Il sito scarica automaticamente la versione 7B20 dopo aver riconosciuto Emerald USA. Il link alla sola BPS serve per chi usa un altro programma.</p></details>
+    <details><summary>Posso usare il telefono?</summary><p>Sì, se il browser supporta la selezione di file e ha memoria sufficiente. Scegli il file .gba dall’app File, attendi la verifica e salva il risultato nei download.</p></details>
+    <details><summary>Perché il mio file viene rifiutato?</summary><p>Verifica di aver estratto la ROM dall’archivio e di avere la versione inglese USA da 16 MB con CRC32 1F1C08FB. Rinominare un file non ne modifica il contenuto.</p></details>
+    <details><summary>Posso mantenere il mio salvataggio?</summary><p>La patch non converte i salvataggi di Emerald. Se usi già Quetzal ITA 7B20, conserva l’originale e usa una copia del salvataggio con lo stesso nome di base della nuova ROM.</p></details>
+  </dialog>
+</body>
+</html>
