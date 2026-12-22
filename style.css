@@ -6,7 +6,7 @@ body{min-width:300px;min-height:100vh;background:var(--ocean)}
 [hidden],.icons{display:none!important}
 img{image-rendering:pixelated;display:block}
 button,a{font:inherit;color:inherit;cursor:pointer;background:none;border:0;text-decoration:none;padding:0;touch-action:manipulation}
-button,.manual,nav a,.primary,.brand,.notes span,.version{display:inline-flex;align-items:center;justify-content:center;gap:8px}
+button,.primary,.brand,.notes span,.version{display:inline-flex;align-items:center;justify-content:center;gap:8px}
 svg{display:block;width:1.2em;height:1.2em;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 :focus-visible{outline:3px solid var(--focus);outline-offset:4px}
 header{height:66px;background:var(--ocean);color:#fffef1;position:relative;z-index:1;--focus:#ffe799}
@@ -15,12 +15,8 @@ header{height:66px;background:var(--ocean);color:#fffef1;position:relative;z-ind
 .brand img{width:39px;height:39px;margin-right:3px}
 .brand span{color:#65e8b3}
 nav{display:flex;align-items:center;gap:30px;font-weight:600;font-size:15px}
-nav a,nav button{min-height:42px}
-nav a:hover,nav button:hover,.manual:hover{color:#7ef4c9}
-.github{padding-left:26px;position:relative}
-.github:before{content:"";position:absolute;height:22px;left:0;width:1px;background:#3a525d}
-.github svg{width:20px;height:20px}
-.github .ext{width:14px;height:14px;margin-left:-4px}
+nav button{min-height:42px}
+nav button:hover{color:#7ef4c9}
 main{position:relative}
 .hero{height:clamp(265px,21.5vw,328px);position:relative;isolation:isolate}
 .scene{position:absolute;inset:0 0 auto;z-index:-1;height:clamp(440px,35vw,555px);background:url(assets/paesaggio.png) center top / 100% 100% no-repeat;image-rendering:pixelated}
@@ -60,7 +56,6 @@ progress::-webkit-progress-bar{background:#c7e6db}
 progress::-webkit-progress-value{background:repeating-linear-gradient(120deg,#0dad7c 0 9px,#18bb89 9px 18px)}
 progress::-moz-progress-bar{background:#0dad7c}
 footer{text-align:center;padding:22px 18px 15px;--focus:#ffe799}
-.manual{font-size:14px;color:#d1ede9;font-weight:600;min-height:36px}
 footer p{font-size:12px;line-height:1.6;color:#91acb8;margin-top:9px}
 dialog{color:var(--ink);background:var(--cloud);max-width:min(500px,92vw);border:3px solid var(--ink);border-radius:20px;padding:31px 30px 32px;box-shadow:0 6px 0 #021924;line-height:1.55;max-height:86dvh;overscroll-behavior:contain}
 dialog::backdrop{background:#031b29b8}
@@ -88,7 +83,7 @@ html:has(dialog[open]){overflow:hidden}
 }
 @media(max-width:730px){
   header{height:58px}.bar{padding:0 20px}
-  nav{font-size:14px;gap:19px}.github{padding-left:18px}.github span,.github .ext{display:none}
+  nav{font-size:14px;gap:19px}
   .brand{font-size:19px}.brand img{width:32px;height:32px}
   .hero{height:32vw}.scene{height:54vw;background-size:170% 100%}
   .banner{width:94%}h1{margin-top:0;width:56%}.bird{width:41%}
@@ -100,7 +95,7 @@ html:has(dialog[open]){overflow:hidden}
 }
 @media(max-width:525px){
   .bar{padding:0 15px}.brand{gap:3px;letter-spacing:-.65px}
-  nav{gap:16px}nav button svg{display:none}.github{padding-left:14px}
+  nav{gap:16px}nav button svg{display:none}
   .hero{height:clamp(157px,43vw,204px);overflow:visible}
   .scene{height:calc(100% + 118px);background-size:auto 100%}
   .banner{width:100%;overflow:hidden}
@@ -120,7 +115,7 @@ html:has(dialog[open]){overflow:hidden}
 }
 @media(max-width:355px){
   .brand{font-size:16px}.brand img{width:28px;height:28px}
-  nav{gap:10px}.bar{padding:0 12px}.github{padding-left:10px}
+  nav{gap:10px}.bar{padding:0 12px}
   .panel{padding-inline:12px}.notes span{font-size:12px}.feedback p{font-size:13px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
