@@ -4,16 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#082535">
-  <meta name="description" content="Crea Pokémon Quetzal ITA 7B20 da Pokémon Emerald USA. La patch si applica direttamente nel browser e la ROM resta sul tuo dispositivo.">
+  <meta name="description" content="Crea Pokémon Quetzal ITA 7B22 da Pokémon Emerald USA. La patch si applica direttamente nel browser e la ROM resta sul tuo dispositivo.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; worker-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
   <meta name="referrer" content="no-referrer">
   <meta property="og:title" content="Pokémon Quetzal ITA">
-  <meta property="og:description" content="Applica la patch italiana 7B20 a Pokémon Emerald USA direttamente dal browser.">
+  <meta property="og:description" content="Applica la patch italiana 7B22 a Pokémon Emerald USA direttamente dal browser.">
   <meta property="og:locale" content="it_IT">
   <link rel="icon" href="assets/piuma.png" type="image/png">
   <link rel="stylesheet" href="style.css">
-  <title>Pokémon Quetzal ITA · Patch italiana 7B20</title>
-  <script src="app.js" defer></script>
+  <title>Pokémon Quetzal ITA · Patch italiana 7B22</title>
+  <script src="app.js?v=7b22" defer></script>
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
@@ -43,7 +43,7 @@
       </div>
     </div>
     <section class="panel" aria-labelledby="heading">
-      <div class="head"><h2 id="heading">Applica la patch italiana</h2><span class="version"><i></i>7B20</span></div>
+      <div class="head"><h2 id="heading">Applica la patch italiana</h2><span class="version"><i></i>7B22</span></div>
       <div class="drop" id="drop">
         <img class="cart" src="assets/cartuccia.png" alt="" width="96" height="76">
         <div class="feedback" aria-live="polite" aria-atomic="true">
@@ -53,7 +53,7 @@
         <progress id="progress" max="100" value="0" aria-label="Avanzamento" hidden></progress>
         <input id="file" type="file" accept=".gba" aria-label="Scegli una ROM di Pokémon Emerald" hidden>
         <button class="primary" id="pick" disabled><svg><use href="#upload"/></svg><span>Scegli file</span></button>
-        <a class="primary" id="download" download="Pokemon-Quetzal-ITA-7B20.gba" hidden><svg><use href="#downloadIcon"/></svg>Scarica la ROM</a>
+        <a class="primary" id="download" download="Pokemon-Quetzal-ITA-7B22.gba" hidden><svg><use href="#downloadIcon"/></svg>Scarica la ROM</a>
         <button class="text-btn" id="reset" hidden>Annulla</button>
         <noscript>Attiva JavaScript per applicare la patch nel browser.</noscript>
       </div>
@@ -71,7 +71,7 @@
     <h2 id="guide-title">Come applicare la patch</h2>
     <ol>
       <li><b>Prepara una copia del gioco.</b> Usa Pokémon Emerald in inglese per Game Boy Advance. Se è in un archivio ZIP, estrai prima il file .gba.</li>
-      <li><b>Scegli il file .gba.</b> Il browser controlla la versione e scarica la patch 7B20. L’applicazione è automatica. Tieni aperta questa pagina.</li>
+      <li><b>Scegli il file .gba.</b> Il browser controlla la versione e scarica la patch 7B22. L’applicazione è automatica. Tieni aperta questa pagina.</li>
       <li><b>Premi “Scarica la ROM”.</b> Salva il nuovo file separatamente e aprilo con il tuo emulatore GBA.</li>
     </ol>
     <p>Il file originale rimane intatto. Conserva una copia dei tuoi salvataggi prima di iniziare.</p>
@@ -87,10 +87,11 @@
     <button class="x" aria-label="Chiudi"><svg><use href="#close"/></svg></button>
     <h2 id="faq-title">Domande frequenti</h2>
     <details open><summary>Il sito riceve la mia ROM?</summary><p>No. Il browser legge il file, applica la patch e verifica il risultato sul tuo dispositivo. La ROM e i salvataggi non vengono inviati al sito.</p></details>
-    <details><summary>Devo scaricare anche la patch BPS?</summary><p>No. Il sito scarica automaticamente la versione 7B20 dopo aver riconosciuto Emerald USA.</p></details>
+    <details><summary>Devo scaricare anche la patch BPS?</summary><p>No. Il sito scarica automaticamente la versione 7B22 dopo aver riconosciuto Emerald USA.</p></details>
     <details><summary>Posso usare il telefono?</summary><p>Sì, se il browser supporta la selezione di file e ha memoria sufficiente. Scegli il file .gba dall’app File, attendi la verifica e salva il risultato nei download.</p></details>
     <details><summary>Perché il mio file viene rifiutato?</summary><p>Verifica di aver estratto la ROM dall’archivio e di avere la versione inglese USA da 16 MB con CRC32 1F1C08FB. Rinominare un file non ne modifica il contenuto.</p></details>
-    <details><summary>Posso mantenere il mio salvataggio?</summary><p>La patch non converte i salvataggi di Emerald. Se usi già Quetzal ITA 7B20, conserva l’originale e usa una copia del salvataggio con lo stesso nome di base della nuova ROM.</p></details>
+    <details><summary>Come continuo la mia partita di Quetzal?</summary><p>Salva dal menu del gioco e chiudi l’emulatore. Crea la nuova versione a partire da Emerald in inglese. Conserva il salvataggio originale di Quetzal e metti una copia chiamata <strong>Pokemon-Quetzal-ITA-7B22.sav</strong> nella cartella dei salvataggi dell’emulatore.</p><p>Avvia la nuova versione e scegli <strong>Continua</strong>. Evita i salvataggi rapidi della versione precedente. La patch non converte le partite di Emerald.</p></details>
+    <details><summary>Cosa cambia nella 7B22?</summary><p>La traduzione ora include 311 telefonate dello Sfidafonino. Abbiamo rivisto le descrizioni delle decorazioni delle Basi Segrete, il vocabolario per comporre frasi e diversi testi delle lotte e delle Gare Pokémon.</p></details>
   </dialog>
 </body>
 </html>

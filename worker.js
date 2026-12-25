@@ -1,9 +1,9 @@
 'use strict';
 // L'unica richiesta di rete è il GET del BPS. I dati della ROM restano in memoria.
-const PATCH = 'patch/Quetzal-ITA-7B20-da-Emerald-USA.bps';
+const PATCH = 'patch/Quetzal-ITA-7B22-da-Emerald-USA.bps';
 const base = {size: 16777216, crc: 0x1f1c08fb, sha: 'a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af'};
-const patch = {size: 15331477, sha: 'c308820b84f41c0fe5c397df7067572809366a27116c963d5f27d42962cee653'};
-const result = {size: 33554432, crc: 0x05112fd8, sha: 'd1d5c4c10d3b355d18dd7e5a8fc1672155a6273e5ab3102eb08137222b12c6cc'};
+const patch = {size: 15452371, sha: '7b932669cfbd84b96fe0d2d1b4fdb1f4ebd0ae7cdf345cdebeb374eee842c160'};
+const result = {size: 33554432, crc: 0x5658a592, sha: '85dbc939f8e8991972ce8987450b861d1ac53fdc58efd345ff9e7255fbe2f6be'};
 const table = Uint32Array.from({length: 256}, (_, i) => {
   for (let j = 0; j < 8; j++) i = (i >>> 1) ^ ((i & 1) ? 0xedb88320 : 0);
   return i >>> 0;

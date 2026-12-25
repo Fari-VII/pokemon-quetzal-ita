@@ -32,7 +32,7 @@ const errors = {
   https: ['Apri il sito con HTTPS', 'La verifica del file richiede una connessione sicura o localhost.'],
   network: ['Download della patch interrotto', 'Controlla la connessione e seleziona di nuovo la ROM.'],
   patch: ['Patch non valida', 'Non è stato creato alcun file. Ricarica la pagina e riprova.'],
-  output: ['Verifica non riuscita', 'Il risultato non coincide con la 7B20. Ricarica la pagina e riprova.'],
+  output: ['Verifica non riuscita', 'Il risultato non coincide con la 7B22. Ricarica la pagina e riprova.'],
   worker: ['Elaborazione interrotta', 'Riprova in un browser aggiornato, con sufficiente memoria libera.']
 };
 let worker = null, url = null, timeout = null;
@@ -81,7 +81,7 @@ function choose(files) {
   progress.value = 0;
   setView('busy', stages.read, 'Il file viene elaborato sul tuo dispositivo.');
   try {
-    const job = new Worker('worker.js');
+    const job = new Worker('worker.js?v=7b22');
     worker = job;
     job.onmessage = ({data}) => {
       if (worker !== job) return;
@@ -92,7 +92,7 @@ function choose(files) {
         try {
           url = URL.createObjectURL(new Blob([data.data], {type:'application/octet-stream'}));
           download.href = url;
-          setView('ready', 'La ROM italiana è pronta!', 'Pokémon Quetzal ITA · 7B20 · 32 MB');
+          setView('ready', 'La ROM italiana è pronta!', 'Pokémon Quetzal ITA · 7B22 · 32 MB');
           download.focus({preventScroll:true});
         } catch { fail('worker'); }
         return;
